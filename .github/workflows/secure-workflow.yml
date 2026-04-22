@@ -1,0 +1,6 @@
+name: Secure Workflow Example
+
+on:
+  push:
+    branches:
+      - main
